@@ -1,4 +1,4 @@
-# ConvertToDotGraph(bool horizontal = false)
+### # ConvertToDotGraph(bool horizontal = false)
 
 Defined decision tree can be converted to a DOT graph definition using **ConvertToDotGraph()** method.
 
