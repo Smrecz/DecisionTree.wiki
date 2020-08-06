@@ -1,0 +1,12 @@
+# v1.0.2
+* Added optional Action parameter to nodes and results - graph will be now generated with actions displayed if any apply.
+* Graph styling and formatting, different colors will be applied based on node/result type.
+* Using ApprovalTests for test assertion and better documentation.
+* DecisionResult action type changed from `Action<T>` to `Expression<Func<T, T>>` to allow logic parsing into graph definition and enforce fluent design on evaluated DTO.
+
+# v1.0.1
+* Improved graph definition generation.
+* Other minor enhancements.
+
+# v1.0.0
+* Initial release of DecisionTree.
