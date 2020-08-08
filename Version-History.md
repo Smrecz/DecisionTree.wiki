@@ -1,3 +1,9 @@
+# v1.0.3
+* Mandatory title for each node.
+* Builders fluent design patter.
+* Additional dotgraph options to change generated graph layout.
+* Option to generate graph definition where each node visit has unique Id and separate block.
+
 # v1.0.2
 * Added optional Action parameter to nodes and results - graph will be now generated with actions displayed if any apply.
 * Graph styling and formatting, different colors will be applied based on node/result type.
