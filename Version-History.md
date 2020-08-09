@@ -1,4 +1,7 @@
-# v.1.0.4
+# v1.0.5
+* Improved extendability and performance
+
+# v1.0.4
 * Introduced DecisionAction node to apply action without changing the path.
 
 # v1.0.3
