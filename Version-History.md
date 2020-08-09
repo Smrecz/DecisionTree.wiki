@@ -1,3 +1,6 @@
+# v.1.0.4
+* Introduced DecisionAction node to apply action without changing the path.
+
 # v1.0.3
 * Mandatory title for each node.
 * Builders fluent design patter.
