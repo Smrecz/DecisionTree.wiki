@@ -1,3 +1,6 @@
+# v1.0.6
+* Optional action can be added to a decision node path.
+
 # v1.0.5
 * Improved extendability and performance.
 
