@@ -45,3 +45,11 @@ Defined by `AddAction(Expression<Func<T, T>>)`<br/>
 <br/>
 Defined by `AddPath(TResult, IDecision<T>, IActionPath<T>)`<br/>
 
+# Result `IDecisionResult<T>`
+
+## TODO
+
+# Action `IDecisionAction<T>`
+
+## TODO
+
